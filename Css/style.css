@@ -1,0 +1,818 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+:root {
+    /* typography */
+    --font-size-heading1: 3.5rem;
+    --font-size-heading2: 1.75rem;
+    --font-size-heading3: 1.5rem;
+    --font-size-heading4: 1.2rem;
+
+    --font-size-body1: 1.25em;
+    --font-size-body2: 1em;
+
+    --font-family: "Inter", sans-serif;
+
+    --color-primary: #fff;
+    --color-secondary: #000;
+    --color-accent: #AD94FA;
+    --color-sprinkle: #F3F4F6;
+    --color: #e6e8ec;
+    --color-usage: #262626;
+    --color-form: #4E4747;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+
+}
+
+.Logo {
+    width: 200px;
+}
+
+.logo {
+    width: 85px;
+}
+
+header {
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+}
+
+.imglogo {
+    width: 30px;
+}
+
+.NavButton {
+    width: 1200px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 0em;
+}
+
+.LogoImage {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 5em;
+}
+
+.LogoParagrapgh {
+    position: relative;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+    font-weight: 400;
+}
+
+.LogoParagrapgh::before {
+    content: "";
+
+    width: 20px;
+    height: 20px;
+
+    background-image: url(../Image/download\ 1.svg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: block;
+
+    position: absolute;
+    left: -1.6em;
+}
+
+.LogoParagrapgh::after {
+    content: "";
+
+    width: 25px;
+    height: 20px;
+
+    background-image: url(../Image/arrow-drop-down-svgrepo-com.svg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: block;
+
+    position: absolute;
+    top: 0;
+    right: -1.3em;
+}
+
+
+.NavBtn {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+}
+
+.NavBtns {
+    list-style-type: none;
+}
+
+.NavBtns:nth-child(1) button {
+    padding: .7em 1em;
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+
+    border-radius: 10px;
+    border: none;
+}
+
+.NavBtns:nth-child(2) button {
+    padding: .5em 1.5em;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: var(--color-primary);
+}
+
+.Herosection {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+
+    background-color: var(--color-sprinkle);
+}
+
+.HeadingImage {
+    width: 600px;
+    margin-left: -3em;
+}
+
+.Innersection {
+    width: 1200px;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 3em;
+}
+
+.PowerHeading {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.PoweredHeadingText {
+    width: 60%;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-heading1, 3.5vw, --font-size-body1);
+    line-height: 1;
+
+    padding-top: 1em;
+}
+
+.PoweredHeadingParagrapgh {
+    width: 85%;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body1);
+
+    color: var(--color-form);
+
+    padding-top: 1em;
+}
+
+.PowerHeadingBtn {
+    padding: 2.5em 3em;
+
+    color: var(--color-primary);
+    background: linear-gradient(102deg, #4B7BF6 0.76%, #FC47CF 88.76%);
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+    font-weight: 600;
+
+    border-radius: 10px;
+    border: none;
+
+    margin-top: 2em;
+
+    position: relative;
+}
+
+.PowerHeadingBtn::before{
+    content: "Explore trending palettes";
+
+    position: absolute;
+
+    top: 0;
+    right: -10.8em;
+
+    background: var(--color-primary);
+    color: var(--color-form);
+
+    font-family: var(--font-family);
+    font-size: .9em;
+
+    padding: 1em .8em;
+
+    border-radius: 10px;
+}
+
+.SecondSection {
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 2em 0em;
+
+    background-color: var(--color);
+}
+
+.TransformSection {
+    width: 50%;
+    min-width: 400px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 3em;
+    padding-bottom: 2em;
+}
+
+
+.TransformSectionText {
+    font-family: var(--font-family);
+    font-size: var(--font-size-heading2);
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.TransformSectionParagraph {
+    font-family: var(--font-family);
+    font-size: var(--font-size-body1);
+    font-weight: 400;
+
+    padding-top: 1em;
+
+    color: var(--color-form);
+}
+
+
+.InputText {
+    padding: .7em 8em;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+    font-weight: 500;
+}
+
+.InputBtn {
+    background: var(--CTA-Botton, linear-gradient(260deg, #3F80F6 -19.43%, #FC47CF 125.35%));
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+
+    padding: .7em 1.5em;
+
+    border-radius: 4px;
+    border: none;
+
+    margin-top: 1em;
+}
+
+
+.boxsectionwrap {
+    width: 80%;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: .8em;
+
+    padding-top: 1.5em;
+
+    position: relative;
+}
+
+.boxSection {
+    width: 90px;
+    height: 100px;
+
+    border-radius: 15px;
+}
+
+.boxSection::after{
+    content: "#2D5A27";
+
+    position: absolute;
+    bottom: -1.6em;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+    padding-left: .3em;
+
+    color: var(--color-form);
+}
+
+.boxSection:nth-child(1) {
+    background-color: #2D5A27;
+
+    position: relative;
+}
+
+
+
+.boxSection:nth-child(2) {
+    background-color: #8FBC8F;
+}
+
+.boxSection:nth-child(2)::after {
+    content: "#8FBC8F";
+}
+
+.boxSection:nth-child(3) {
+    background-color: #90EE90;
+}
+
+.boxSection:nth-child(3)::after {
+    content: "#9OEE90";
+}
+
+.boxSection:nth-child(4) {
+    background-color: #654321;
+}
+
+.boxSection:nth-child(4)::after {
+    content: "#654321";
+}
+
+.boxSection:nth-child(5) {
+    background-color: #DEB887;
+}
+
+.boxSection:nth-child(5)::after {
+    content: "#DEB887";
+}
+
+.Sectionwrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-sprinkle);
+}
+
+.InnerSection {
+    width: 1200px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.ProductFeature {
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: center;
+
+    padding-bottom: 1em;
+    margin-top: 4em;
+
+    gap: 1em;
+}
+
+.SectionFeatures {
+    width: 23%;
+    min-width: 260px;
+
+    background-color: var(--color-primary);
+
+    padding: 1em 1em;
+    padding-bottom: 2.5em;
+
+    text-align: center;
+}
+
+.Featureslogo {
+    width: 70px;
+    padding-top: 2em;
+}
+
+.FeaturesHeadingText {
+    font-family: var(--font-family);
+    font-size: var(--font-size-heading4);
+
+    padding-top: 1em;
+}
+
+.FeaturesParagraph {
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+
+    color: var(--color-form);
+
+    padding-top: 1.5em;
+}
+
+
+.PaletteComponent {
+    width: 60%;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-primary);
+
+    border-radius: 40px;
+
+    border: 1px solid #E35A3D;
+
+    margin: 3em 3em;
+    gap: 1em;
+}
+
+.PaletteParagraph {
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+    font-weight: 500;
+
+    color: #FF5733;
+
+    padding: 1em 0em;
+}
+
+.FifthSection {
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 2em 0em;
+
+    background-color: var(--color);
+}
+
+.Lastsection {
+    width: 1200px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.TransformComponent {
+    width: 60%;
+    
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 3em;
+}
+
+.TransformSectionTexts {
+    font-family: var(--font-family);
+    font-size: var(--font-size-heading2);
+    font-weight: 800;
+
+    letter-spacing: px;
+}
+
+.TransformSectionParagraphs {
+    font-family: var(--font-family);
+    font-size: var(--font-size-body1);
+    font-weight: 400;
+
+    padding-top: .5em;
+
+    color: var(--color-form);
+}
+
+.InputTexts {
+    width: 75%;
+    padding: .7em 6em;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+    font-weight: 500;
+}
+
+.BoxSection {
+    width: 100%;
+    height: 300px;
+
+
+    position: relative;
+    top: 3em;
+
+    border-radius: 15px;
+
+    background: linear-gradient(102deg, #4B7BF6 0.76%, #FC47CF 88.76%);
+}
+
+.BoxSection::after {
+    content: "#FF00CC + #433FF";
+
+    position: absolute;
+    bottom: 2em;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+    font-weight: 500;
+
+    background-color: #dbb0f7;
+    border-radius: 50px;
+
+    transform: translateX(50%);
+    padding: .8em 1.1em; 
+}
+
+.FooterImage {
+    width: 40px;
+
+    background-color: var(--color-form);
+    border-radius: 100px;
+
+    padding: .3em .3em;
+
+    margin-top: 1.5em;
+}
+
+.FooterSection {
+    width: 100%;
+
+    background-color: var(--color);
+
+    padding-top: 2em;
+    padding-bottom: 3em;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+}
+
+.FooterSeconsection {
+    width: 1200px;
+
+    background-color: #ECF4FD;
+
+    border-radius: 30px;
+    border: 1px solid #AAAEAF;
+
+    padding: 2em 2em 5em 2em;
+}
+
+
+.FollowInformation {
+    width: 100%;
+    background-color: var(--color-usage);
+
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding-bottom: 2em;
+}
+
+.FooterHeadingText {
+    font-family: var(--font-family);
+    font-size: var(--font-size-heading2);
+
+    color: var(--color-primary);
+
+    padding-top: 1em;
+}
+
+.FooterHeadingParagraph {
+    font-family: var(--font-family);
+    font-size: var(--font-size-body1);
+
+    color: var(--color-sprinkle);
+}
+
+.ImageFooter {
+    display: flex;
+    gap: 1.5em;
+}
+
+.FooterWrapper {
+    width: 100%;
+
+    background-color: var(--color-primary);
+
+    border-radius: 15px;
+    padding-bottom: 2em;
+
+}
+
+.FooterSecondwrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+
+    gap: 3em;
+
+    padding: 1em 2em;
+
+    margin-top: 2em;
+
+    padding-bottom: 3em;
+}
+
+.FooterFeatures {
+    padding-top: 3em;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: .7em;
+
+    margin-left: 1em;
+}
+
+.FooterFeature {
+    padding-top: 3em;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: .7em;
+}
+
+.Feature {
+    display: flex;
+    flex-direction: column;
+
+    gap: .5em;
+}
+
+.FeaturesHeading {
+    font-family: var(--font-family);
+    font-size: var(--font-size-body1);
+}
+
+.Footerparagraph {
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+
+    color: var(--color-form);
+}
+
+.Lastimgage {
+    width: 40px;
+}
+
+.lastimage {
+    width: 40px;
+
+    border-radius: 100px;
+}
+
+.FeaturesHeading {
+    display: flex;
+    align-items: center;
+
+    gap: .5em;
+}
+
+.image {
+    display: flex;
+
+    gap: .7em;
+}
+
+.Logoo {
+    width: 160px;
+}
+
+.smalllogo {
+    width: 20px;
+}
+
+.LastFooter {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0em 2em;
+    padding-top: 2em;
+
+    border-top: 1px solid rgb(83, 82, 82);
+}
+
+.LastFooterParagraph {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-body2);
+
+    color: var(--color-form);
+}
+
+@media(max-width: 992px) {
+    .NavButton {
+        padding: 1.5em 2.5em;
+    }
+
+    .Innersection {
+        flex-direction: column;
+        padding: 2em 2em;
+    }
+}
+
+@media(max-width: 700px) {
+    .LogoImage {
+        width: 100%;
+        display: flex;
+
+        justify-content: space-between;
+    }
+
+    .NavBtn {
+        display: none;
+    }
+
+    .Logo {
+        width: 150px;
+    }
+
+}
+
+@media(max-width: 500px) {
+    .SectionFeatures {
+        flex-grow: 1;
+    }
+}
